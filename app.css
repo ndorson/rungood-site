@@ -26,7 +26,7 @@
 /* ---- dashboard ---- */
 #rg-dash { width: 1000px; height: 620px; display: flex; flex-direction: column; }
 .rg-title { height: 30px; flex: none; display: flex; align-items: center; gap: 9px; padding: 0 0 0 14px; background: #08090b; border-bottom: 1px solid var(--ln); font-size: 11.5px; }
-.rg-title .spade { width: 13px; height: 13px; fill: var(--acc); }
+.rg-title .spade { width: 16px; height: 16px; }
 .rg-title b { font-weight: 700; letter-spacing: .14em; font-size: 10px; }
 .rg-title .sep { color: var(--ink3); } .rg-title .sec { color: var(--ink2); }
 .rg-pill { display: inline-flex; align-items: center; gap: 6px; height: 21px; padding: 0 10px; border-radius: 99px; background: var(--s2); border: 1px solid var(--ln2); color: var(--ink2); font-size: 10.5px; white-space: nowrap; }
@@ -38,7 +38,7 @@
 .rg-rail { width: 52px; flex: none; background: #0e1013; border-right: 1px solid var(--ln); display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 0; }
 .rg-rail span { width: 36px; height: 32px; display: grid; place-items: center; border-radius: 8px; color: var(--ink2); position: relative; }
 .rg-rail svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.rg-rail .logo svg { fill: var(--acc); stroke: none; }
+.rg-rail .logo svg { width: 24px; height: 24px; stroke: none; }
 .rg-rail .on { background: rgba(245,153,74,.12); color: var(--acc); }
 .rg-rail .on::before { content: ''; position: absolute; left: -8px; top: 7px; bottom: 7px; width: 3px; border-radius: 2px; background: var(--acc); }
 .rg-main { flex: 1; min-width: 0; display: grid; grid-template-columns: 565px minmax(0, 1fr); gap: 10px; padding: 10px; }
